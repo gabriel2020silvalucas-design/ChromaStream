@@ -1,0 +1,8 @@
+{
+  "name": "ChromaStream",
+  "description": "A premium video creator platform with AI-powered video generation and studio management features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
